@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Example</title>
+</head>
+<body>
+<button onclick="loadImage()"> click Me</button>
+ <p id="para1">click the button to see the image</p>
+ <img src="dog" alt="img loaded" id="image1" style="display: none;">
+
+
+<script>
+    
+
+    function loadImage(){
+        const output = document.getElementById("para1");
+        const paragraph  = document.getElementById("image1");
+
+        output.textContent="Image will be loading plese wait";
+        paragraph.style.display="none";
+
+        setTimeout ( () => {
+        output.textContent="image succesfully showed";
+        paragraph.style.display= "block";
+        },2000);
+    }
+    
+</script>
+   
+
+
+</body>
+</html>
